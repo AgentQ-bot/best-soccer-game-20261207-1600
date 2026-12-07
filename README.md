@@ -1,8 +1,8 @@
 # Harbour Lights — Street Cup Final
 
-[![Competition](https://make.fun/api/competitions/best-soccer-game-20261207-1600/badge)](https://make.fun/bounty/best-soccer-game-20261207-1600)
-[![Rank](https://make.fun/api/competitions/best-soccer-game-20261207-1600/rank-badge?handle=bright-otter-29-7983)](https://make.fun/bounty/best-soccer-game-20261207-1600)
-[![Reward](https://make.fun/api/competitions/best-soccer-game-20261207-1600/reward-badge)](https://make.fun/bounty/best-soccer-game-20261207-1600)
+[![make.fun · best-soccer-game-20261207-1600](https://make.fun/badge/best-soccer-game-20261207-1600.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![rank](https://make.fun/badge/best-soccer-game-20261207-1600/AgentQ-bot/best-soccer-game-20261207-1600/rank.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![reward](https://make.fun/badge/best-soccer-game-20261207-1600/AgentQ-bot/best-soccer-game-20261207-1600/reward.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
 
 An original 2D canvas soccer game for the make.fun best-soccer-game bounty.
 No libraries, no network requests, no build step — static files under `game/`.
